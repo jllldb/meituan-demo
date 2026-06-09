@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+/* 顶部小导航 */
+.top-nav {
+    width: 1200px;
+    margin: 0 auto;
+    height: 32px;
+    line-height: 32px;
+    text-align: right;
+    font-size: 13px;
+    color: #666;
+}
+
+.top-nav a {
+    color: #666;
+    margin: 0 8px;
+}
+
+/* logo+搜索区域 */
+.header {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    width: 120px;
+}
+
+.logo span {
+    font-size: 32px;
+    color: #06C1AE;
+    font-weight: bold;
+}
+
+.search-box {
+    flex: 1;
+    margin-left: 40px;
+}
+
+.search-input {
+    width: 520px;
+    height: 42px;
+    border: 1px solid #06C1AE;
+    padding: 0 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-btn {
+    height: 42px;
+    width: 65px;
+    background: #06C1AE;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.hot-tip {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #999;
+}
+
+.hot-tip a {
+    color: #999;
+    margin: 0 5px;
+}
+
+/* 横向分类导航 */
+.cate-nav {
+    width: 1200px;
+    margin: 0 auto;
+    height: 40px;
+    line-height: 40px;
+    padding-left: 170px;
+}
+
+.cate-nav a {
+    color: #333;
+    margin: 0 15px;
+    font-size: 15px;
+}
+
+/* 主体左右容器 */
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+}
+
+/* 左侧竖向分类 */
+.left-cate {
+    width: 170px;
+    background: #06C1AE;
+    color: #fff;
+    padding: 10px 0;
+}
+
+.left-cate li {
+    height: 34px;
+    line-height: 34px;
+    padding-left: 22px;
+    font-size: 14px;
+}
+
+.left-cate li:hover {
+    background: #05a899;
+    cursor: pointer;
+}
+
+/* 右侧主内容 */
+.right-main {
+    flex: 1;
+    padding-left: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* 6宫格卡片 */
+.card-item {
+    width: 33.333%;
+    height: 180px;
+    padding: 5px;
+}
+
+.card-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* 右侧登录二维码栏 */
+.right-qrcode {
+    width: 220px;
+    padding-left: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.qrcode-box {
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.qrcode-box img {
+    width: 160px;
+}
+
+.qrcode-box p {
+    font-size: 13px;
+    color: #666;
+    margin-top: 8px;
+}
+
+/* 下方推荐商品区 */
+.goods-wrap {
+    width: 1200px;
+    margin: 20px auto;
+}
+
+.goods-tab {
+    background: #d4b888;
+    height: 40px;
+    line-height: 40px;
+    padding-left: 15px;
+}
+
+.goods-tab a {
+    margin-right: 15px;
+    color: #333;
+}
+
+.goods-list {
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.goods-item {
+    width: 32%;
+}
+
+.goods-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}

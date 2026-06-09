@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>美食详情-美团</title>
+    <link rel="stylesheet" href="../CSS/food.css">
+</head>
+<body>
+<!-- 复用顶部导航 -->
+<div class="top-nav">
+    <a href=" ">切换城市</a>|
+    <a href="dengluzhuce.html">立即登录</a>|
+    <a href="dengluzhuce.html">注册</a>|
+    <a href="#">我的美团</a>|
+    <a href="#">商家APP</a>|
+    <a href="./index.html">返回首页</a>|
+    <a href="javascript:toCart()" style="color:#06C1AE">购物车</a>
+</div>
+    <div class="header">
+        <div class="logo">
+            <span>美团</span>
+        </div>
+        <div class="search-box">
+            <input class="search-input" placeholder="搜索商家或菜品">
+            <button class="search-btn">搜索</button>
+            <div class="hot-tip">
+                热门：<a href="#">火锅</a><a href="#">烧烤</a><a href="#">中餐</a>
+            </div>
+        </div>
+    </div>
+    <div class="cate-nav">
+        <a href="./index.html">首页</a>
+        <a href="#">美团外卖</a>
+        <a href="#">猫眼电影</a>
+        <a href="#">美团酒店</a>
+        <a href="#">民宿/公寓</a>
+        <a href="#">商家入驻</a>
+    </div>
+
+    <!-- 门店大图 -->
+    <div class="food-banner">
+        <img src="../image/huoguo.png" alt="门店全景">
+    </div>
+
+    <!-- 门店基础信息+按钮：想去、加入购物 -->
+    <div class="wrap">
+        <div class="shop-info">
+            <div class="shop-title">老成都牛油火锅（总店）</div>
+            <div class="score">★★★★★ 4.8分 | 月售2300+</div>
+            <div class="addr">📍地址：XX市XX区美食街88号</div>
+            <div class="addr">⏰营业时间：10:00-23:00</div>
+            <div class="btn-box">
+                <button class="btn want-go">想去</button>
+                <button class="btn buy-cart">加入购物车</button>
+            </div>
+        </div>
+        <div class="shop-img">
+            <img src="../image/7.png" alt="门店实拍">
+        </div>
+    </div>
+
+    <!-- 菜品商品列表 -->
+    <div class="goods-title">招牌菜品</div>
+    <div class="food-list">
+
+        <!-- 1 -->
+        <div class="food-item">
+            <img src="../image/soup.png" alt="牛油锅底">
+            <div class="food-desc">
+                <div class="food-name">招牌牛油锅底</div>
+                <div class="price">¥58</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'招牌牛油锅底',58,'../image/soup.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="food-item">
+            <img src="../image/beef.png" alt="肥牛卷">
+            <div class="food-desc">
+                <div class="food-name">精品肥牛卷</div>
+                <div class="price">¥36</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'精品肥牛卷',36,'../image/beef.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="food-item">
+            <img src="../image/2.png" alt="毛肚">
+            <div class="food-desc">
+                <div class="food-name">脆爽黑毛肚</div>
+                <div class="price">¥42</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'脆爽黑毛肚',42,'../image/2.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="food-item">
+            <img src="../image/3.png" alt="虾滑">
+            <div class="food-desc">
+                <div class="food-name">手打鲜虾滑</div>
+                <div class="price">¥32</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'手打鲜虾滑',32,'../image/3.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="food-item">
+            <img src="../image/4.png" alt="鸭血">
+            <div class="food-desc">
+                <div class="food-name">鲜鸭血</div>
+                <div class="price">¥12</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'鲜鸭血',12,'../image/4.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="food-item">
+            <img src="../image/5.png" alt="贡菜">
+            <div class="food-desc">
+                <div class="food-name">脆嫩贡菜</div>
+                <div class="price">¥10</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'脆嫩贡菜',10,'../image/5.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="food-item">
+            <img src="../image/meat.png" alt="酥肉">
+            <div class="food-desc">
+                <div class="food-name">现炸小酥肉</div>
+                <div class="price">¥28</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'现炸小酥肉',28,'../image/meat.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="food-item">
+            <img src="../image/6.png" alt="酸梅汤">
+            <div class="food-desc">
+                <div class="food-name">冰镇酸梅汤</div>
+                <div class="price">¥8</div>
+                <div class="cart-control">
+                    <div class="num-box">
+                        <button onclick="changeNum(this,-1)">-</button>
+                        <input type="text" value="1" readonly>
+                        <button onclick="changeNum(this,1)">+</button>
+                    </div>
+                    <button class="add-cart" onclick="addCart(this,'冰镇酸梅汤',8,'../image/6.png')">加入购物车</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../js/food.js"></script>
+</body>
+</html>

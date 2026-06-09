@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>美团外卖 - 购物车</title>
+    <link rel="stylesheet" href="../CSS/gouwuche.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <div class="top-nav">
+        <div class="nav-container">
+            <img src="../image/logo2.png" alt="美团外卖" class="logo">
+            <div class="nav-title">购物车</div>
+            <div class="user-info" onclick="location.href='dengluzhuce.html'">请登录</div>
+        </div>
+    </div>
+
+    <!-- 购物车主面板 -->
+    <div class="cart-container">
+        <!-- 购物车头部 -->
+        <div class="cart-header">
+            <div class="check-all">
+                <input type="checkbox" id="checkAll">
+                <label for="checkAll">全选</label>
+            </div>
+        </div>
+
+        <!-- 商品列表 -->
+        <div class="cart-list" id="cartList">
+            <!-- 商品1 -->
+            <div class="cart-item">
+                <div class="item-check">
+                    <input type="checkbox" class="item-checkbox">
+                </div>
+                <img src="../image/hanbao.jpg" alt="爆脆星星堡" class="item-img">
+                <div class="item-info">
+                    <div class="item-name">爆脆星星堡</div>
+                    <div class="item-desc">单人套餐 + 可乐</div>
+                </div>
+                <div class="item-price">¥28.00</div>
+                <div class="num-control">
+                    <button class="num-btn minus">-</button>
+                    <input type="text" class="num-input" value="1" readonly>
+                    <button class="num-btn plus">+</button>
+                </div>
+                <div class="item-total">¥28.00</div>
+                <div class="item-del">删除</div>
+            </div>
+
+            <!-- 商品2 -->
+            <div class="cart-item">
+                <div class="item-check">
+                    <input type="checkbox" class="item-checkbox">
+                </div>
+                <img src="../image/shutiao.jpg" alt="大份薯条" class="item-img">
+                <div class="item-info">
+                    <div class="item-name">大份薯条</div>
+                    <div class="item-desc">酥脆原味</div>
+                </div>
+                <div class="item-price">¥12.00</div>
+                <div class="num-control">
+                    <button class="num-btn minus">-</button>
+                    <input type="text" class="num-input" value="1" readonly>
+                    <button class="num-btn plus">+</button>
+                </div>
+                <div class="item-total">¥12.00</div>
+                <div class="item-del">删除</div>
+            </div>
+
+            <!-- 可从food.html添加的商品示例 -->
+            <div class="cart-item">
+                <div class="item-check">
+                    <input type="checkbox" class="item-checkbox">
+                </div>
+                <img src="../image/soup.png" alt="招牌牛油锅底" class="item-img">
+                <div class="item-info">
+                    <div class="item-name">招牌牛油锅底</div>
+                    <div class="item-desc">老成都牛油火锅（总店）</div>
+                </div>
+                <div class="item-price">¥58.00</div>
+                <div class="num-control">
+                    <button class="num-btn minus">-</button>
+                    <input type="text" class="num-input" value="1" readonly>
+                    <button class="num-btn plus">+</button>
+                </div>
+                <div class="item-total">¥58.00</div>
+                <div class="item-del">删除</div>
+            </div>
+        </div>
+
+        <!-- 空购物车占位（默认隐藏） -->
+        <div class="empty-cart" id="emptyCart" style="display: none;">
+            <img src="../image/konggouwuche.jpg" alt="空购物车">
+            <p>您的购物车空空如也~</p>
+            <p><a href="food.html" style="color: #FFD200;">去挑选美食</a></p>
+        </div>
+
+        <!-- 底部结算 -->
+        <div class="cart-footer">
+            <div>
+                <span class="total-text">已选商品总价：</span>
+                <span class="total-price" id="totalPrice">¥0.00</span>
+            </div>
+            <button class="pay-btn">去结算</button>
+        </div>
+    </div>
+
+    <!-- 底部版权 -->
+    <div class="footer">
+        © 2025 美团外卖 演示页面
+    </div>
+
+    <!-- 支付弹窗 -->
+    <div id="payPopup" class="pay-popup">
+        <div class="pay-content">
+            <h3>请完成支付</h3>
+            <img id="payQrcode" src="../image/fukuanQR.jpg" alt="支付二维码">
+            <div class="pay-methods">
+                <label>
+                    <input type="radio" name="payType" value="wechat" checked> 微信支付
+                </label>
+                <label>
+                    <input type="radio" name="payType" value="alipay"> 支付宝支付
+                </label>
+            </div>
+            <button id="closePay" class="close-btn">关闭</button>
+        </div>
+    </div>
+
+    <script src="../js/gouwuche.js"></script>
+</body>
+</html>
